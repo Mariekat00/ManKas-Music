@@ -1,0 +1,35 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub/
+.pub-cache/
+*.iml
+.idea/
+.vscode/
+*.lock
+*.log
+*.swp
+*.swo
+
+# Android
+android/key.properties
+android/.gradle/
+android/local.properties
+android/app/release-key.jks
+
+# macOS
+.DS_Store
+
+# Dart
+.dart_tool/
+.packages
+.pub-preload-cache/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/

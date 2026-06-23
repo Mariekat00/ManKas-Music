@@ -1,0 +1,7 @@
+# Template for key.properties
+# Copy this file to key.properties and fill in your values, OR set env vars:
+#   MANKAS_STORE_PASSWORD, MANKAS_KEY_PASSWORD, MANKAS_KEY_ALIAS, MANKAS_STORE_FILE
+storePassword=your_store_password
+keyPassword=your_key_password
+keyAlias=your_key_alias
+storeFile=release-key.jks
